@@ -43,6 +43,15 @@ export interface EnterChatEvent {
 export interface TemplateCardEventData {
   /** 事件类型 */
   eventtype: EventType.TemplateCardEvent;
+  /** 卡片回调数据，SDK 按原始事件结构透传 */
+  template_card_event?: {
+    /** 模板卡片类型 */
+    card_type?: string;
+    /** 用户点击的按钮 key */
+    event_key?: string;
+    /** 任务 ID */
+    task_id?: string;
+  };
   /** 用户点击的按钮 key */
   event_key?: string;
   /** 任务 ID */
